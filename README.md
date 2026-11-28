@@ -37,3 +37,6 @@ This project helped me apply multiple C++ concepts together to build a complete 
 
 ### 🏆 Final Results
 ![Final Results](images/game-results.png)
+
+### 📋 Round History
+![Round History](images/round-history.png)
