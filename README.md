@@ -1,13 +1,31 @@
-Rock Paper Scissors Game
+🚀 Project 1 | Rock Paper Scissors
 
-A console-based game where the player competes against the computer across multiple rounds.
+🎮 A Console-Based C++ Game
 
-- Play between 1 and 10 rounds.
-- Random computer choices.
-- Colored results for each round.
-- Track wins, losses, and draws.
-- Display final game statistics and the overall winner.
-- Search and review previously played rounds.
-- Option to clear the screen and start a new game.
-- Store round details and game statistics using structures and arrays.
-- Use enumerations to manage game choices and results.
+This project is a console-based Rock Paper Scissors game developed using C++. It allows the player to compete against the computer across multiple rounds, with each match tracking results and displaying final statistics.
+
+⚙️ Game Features
+
+- 🔹 Play between 1 and 10 rounds.
+- 🔹 Random computer choices.
+- 🔹 Track wins, losses, and draws.
+- 🔹 Display round results with colored output.
+- 🔹 View detailed match statistics.
+- 🔹 Review the results of previous rounds.
+- 🔹 Start a new match.
+
+🧠 Development Focus
+
+- 🔹 Organizing code using functions.
+- 🔹 Managing game data using structures (struct).
+- 🔹 Using enumerations (enum) to represent game choices and results.
+- 🔹 Working with arrays to store round information.
+- 🔹 Applying randomization and conditional logic.
+- 🔹 Dividing the game into smaller, manageable tasks.
+- 🔹 Planning the project on paper before coding, including breaking down tasks, designing function relationships, and defining program flow.
+
+💡 Key Takeaway
+
+This project helped me apply multiple C++ concepts together to build a complete console game, while improving my ability to organize code, plan project structure, and manage program logic.
+
+🏆 Project 1. From Logic to a Complete Game.
