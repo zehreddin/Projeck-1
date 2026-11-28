@@ -29,3 +29,11 @@ This project is a console-based Rock Paper Scissors game developed using C++. It
 This project helped me apply multiple C++ concepts together to build a complete console game, while improving my ability to organize code, plan project structure, and manage program logic.
 
 🏆 Project 1. From Logic to a Complete Game.
+
+## 📸 Screenshots
+
+### 🎮 Gameplay
+![Gameplay](images/game-round.png)
+
+### 🏆 Final Results
+![Final Results](images/game-results.png)
